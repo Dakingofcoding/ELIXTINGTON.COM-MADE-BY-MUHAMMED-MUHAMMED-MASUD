@@ -1,0 +1,6 @@
+
+  ELIX online  ->  http://127.0.0.1:8777   (brain: groq, tools: 102, confirmations: on)
+
+  LAN mode ON -> open http://192.168.123.11:8777 on your own devices; pairing code: 436067
+
+[elix] local brain llama3.2:3b warmed up
